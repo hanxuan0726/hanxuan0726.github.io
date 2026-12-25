@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#030710">
+<meta name="description" content="Hanxuan Zhou｜华东师范大学，具身智能与机器人学习。从上海出发的旅行足迹、OpenArm 和我的 Haerin 影集。">
+<link rel="canonical" href="https://hanxuan0726.github.io/">
+<meta name="author" content="Hanxuan Zhou">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:url" content="https://hanxuan0726.github.io/">
+<meta property="og:title" content="Hanxuan Zhou — 从上海出发">
+<meta property="og:description" content="华东师范大学 · 具身智能与机器人学习。转动地球看我的旅行足迹，试试 OpenArm 的三角形夹爪，翻阅 Haerin 影集。">
+<meta property="og:image" content="https://hanxuan0726.github.io/assets/share-cover.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hanxuan Zhou 的个人主页，夜色中的地球上有 24 条弧线从上海出发。">
+<meta name="twitter:card" content="summary_large_image">
+<title>Hanxuan Zhou — From Shanghai</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script defer src="places.js"></script>
+<script defer src="photos.js"></script>
+<script defer src="earth.js"></script>
+<script defer src="app.js"></script>
+<script defer src="assets/earth/maps.js"></script>
+<script defer src="robot.js"></script>
+<script defer src="studies.js"></script>
+</head>
+<body>
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+ <symbol id="hz" viewBox="0 0 98 64"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke-width="2.9" d="M6 31C10 22 28 3 30 8C31 12 14 39 9 53C8 55 9 51 12 48M4 42C8 36 29 30 52 22M24 45C39 26 58 1 57 5C61 9 28 50 30 57"/>
+  <path stroke-width="3" d="M50 22C51 19 87 6 84 11C81 16 41 47 41 50C48 47 73 36 91 40"/>
+  <path stroke-width="1.6" d="M14 50Q55 29 83 25M38 58C60 49 79 44 94 45"/></g></symbol>
+ <symbol id="star" viewBox="0 0 32 32"><path d="M16 0C17.2 13.7 18.3 14.8 32 16C18.3 17.2 17.2 18.3 16 32C14.8 18.3 13.7 17.2 0 16C13.7 14.8 14.8 13.7 16 0Z" fill="currentColor" stroke="none"/></symbol>
+ <symbol id="cat" viewBox="0 0 30 26"><path d="M4 12 4 3Q4 1 6 2L11 6Q15 5 19 6L24 2Q26 1 26 3L26 12C32 28 -2 28 4 12Z"/><path d="M9 13v2m12-2v2M13 17q1 1 2 0 1 1 2 0M1 15l4 1m-4 3 4-1M29 15l-4 1m4 3-4-1"/></symbol>
+ <symbol id="nw" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M2.5 12h19m-8-8 8 8-8 8"/></symbol>
+ <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M2.5 12h19M4 7.1q8 2 16 0M4 17q8-2 16 0"/></symbol>
+ <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+ <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="2.75"/></symbol>
+ <symbol id="play" viewBox="0 0 24 24"><path d="M6 4v16l13-8Z" fill="currentColor"/></symbol>
+ <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+ <symbol id="minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+ <symbol id="locate" viewBox="0 0 24 24"><path d="M12 1v5m0 12v5M1 12h5m12 0h5"/><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2" fill="currentColor"/></symbol>
+ <symbol id="drag" viewBox="0 0 28 24"><path d="M9 7C4 8 2 9.5 2 12s4 5 12 5 12-2.5 12-5-2-4-7-5M7 13l-5 0-1 5"/><circle cx="14" cy="12" r="8"/></symbol>
+ <symbol id="copyIcon" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></symbol>
+</svg>
+<a class="skip" href="#work" data-en="Skip to work">跳至作品</a>
+<header class="top" id="topbar">
+ <a href="#home" class="logo magnet" aria-label="Hanxuan Zhou"><svg><use href="#hz"/></svg></a>
+ <nav id="nav">
+  <button class="openMap" data-en="Atlas">足迹</button>
+  <a href="#work" data-en="Work">作品</a>
+  <a href="#haerin" class="catlink"><svg class="ic"><use href="#cat"/></svg>Haerin</a>
+  <a href="#about" data-en="About">关于</a>
+ </nav>
+ <div class="topActions"><button class="lang" id="lang" aria-label="English"><span lang="zh">中</span><i>/</i><span lang="en">EN</span></button>
+ <a href="mailto:51295902169@stu.ecnu.edu.cn" class="contact magnet"><span data-en="Say hello">联系我</span><svg class="ic"><use href="#nw"/></svg></a>
+ <button class="menu" aria-label="菜单" data-label="Menu" aria-expanded="false" aria-controls="nav" id="menu"><i></i><i></i></button></div>
+</header>
+<main>
+<section id="home" class="home" aria-labelledby="myName">
+ <div id="space"><canvas id="sky" aria-hidden="true"></canvas><canvas id="earth" aria-hidden="true"></canvas>
+ <canvas id="paths" tabindex="0" role="region" aria-label="足迹地球，拖动或用方向键旋转，加减号缩放，回车进入足迹列表" data-label="Travel globe. Drag or use arrow keys to rotate, plus or minus to zoom. Enter opens the location list."></canvas>
+ </div>
+ <div class="heroText front">
+ <div class="eyeline"><i class="beacon"></i><span>SHANGHAI, CN</span><b></b><time id="localTime">UTC+8</time></div>
+ <h1 id="myName">Hanxuan<br><em>Zhou</em><button class="comet" id="catStar" aria-pressed="false" aria-controls="catSky" aria-label="点亮小猫星座" data-label="Light up the cat constellation"><svg><use href="#star"/></svg></button></h1>
+ <p class="identity"><span data-en="Embodied AI & Robot Learning">具身智能与机器人学习</span><br><span data-en="East China Normal University">华东师范大学</span></p>
+ <button class="atlasButton openMap magnet"><svg class="ic"><use href="#globe"/></svg><span data-en="Explore my atlas">探索足迹</span><svg class="ic"><use href="#nw"/></svg></button>
+ </div>
+ <div id="catSky" class="front" hidden>
+  <a href="#haerin" aria-label="从小猫星座前往 Haerin 影集" data-label="Go to the Haerin album">
+   <svg viewBox="0 0 212 160" aria-hidden="true">
+    <g stroke="#c7e6ff" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" fill="none">
+     <path class="catTrace" d="M41 78L43 23 78 47 129 44 165 16 173 73 169 104 142 128 105 136 64 127 40 105Z"/>
+     <path class="catTrace" d="M13 75L55 86 M17 114L55 98M156 81L200 67M163 98L200 105 M72 80L79 86 87 78M122 77L130 84 138 74M97 98L102 102 108 97 114 101 119 97"/>
+    </g>
+    <g id="catDots" fill="#eaf6ff"></g>
+   </svg>
+   <span>05.15 &nbsp; / &nbsp; HAERIN ↗</span>
+  </a>
+ </div>
+ <div class="footline front"><a href="#work" class="scrollHint"><span class="down"><svg class="ic"><use href="#arrow"/></svg></span><span>SCROLL</span></a>
+ <div class="mapActions"><span class="gesture"><svg class="ic"><use href="#drag"/></svg><span data-en="Drag to rotate">拖动旋转</span></span>
+ <button class="round magnet resetGlobe" aria-label="回到上海" data-label="Center on Shanghai"><svg class="ic"><use href="#locate"/></svg></button>
+ <button class="round magnet pauseGlobe" aria-label="暂停动效"><svg class="ic"><use href="#pause"/></svg></button></div></div>
+ <div class="atlasUi" id="atlas" hidden role="dialog" aria-modal="true" aria-labelledby="mapTitle">
+  <div class="mapHeader"><div class="goMap"><button id="exitMap" aria-label="返回主页" data-label="Home"><svg class="ic back"><use href="#arrow"/></svg><span data-en="Home">返回主页</span></button>
+   <button id="tour" aria-pressed="false"><svg class="ic"><use href="#play"/></svg><span>逐站看</span></button></div>
+  <div class="mapActions"><button class="round pauseGlobe" aria-label="暂停动效"><svg class="ic"><use href="#pause"/></svg></button><button class="round resetGlobe" aria-label="回到上海" data-label="Center on Shanghai"><svg class="ic"><use href="#locate"/></svg></button><button class="round" id="zoomOut" aria-label="缩小" data-label="Zoom out"><svg class="ic"><use href="#minus"/></svg></button><button class="round" id="zoomIn" aria-label="放大" data-label="Zoom in"><svg class="ic"><use href="#plus"/></svg></button></div></div>
+  <div class="legend">
+   <div class="legendTop"><div><div class="overline" id="totalPlaces"></div><h2 id="mapTitle" data-en="From Shanghai">从上海出发</h2></div>
+   <button id="edit" hidden><svg class="ic"><use href="#plus"/></svg><span data-en="Edit">编辑</span></button></div>
+   <div class="filter" id="filter"></div><div id="placesList"></div>
+   <p class="note" data-en="Regions are marked by reference points. The curves are illustrative.">地区按代表点标注，弧线仅示意起终点。</p>
+  </div>
+  <div class="journey" id="journey" aria-live="polite"></div>
+ </div>
+</section>
+<section id="work" class="work" aria-labelledby="workTitle">
+ <div class="sectTitle"><div class="kicker"><svg class="ic"><use href="#star"/></svg><span data-en="Selected work">精选作品</span></div><h2 id="workTitle">Selected <em>Work</em></h2><span class="folio">01 / 01</span></div>
+ <article id="armPanel">
+ <div id="robotStage" tabindex="0" role="region" aria-label="OpenArm 双臂模型，拖动或用方向键旋转" data-label="OpenArm model. Drag or use arrow keys to rotate.">
+  <div id="armTools" hidden>
+   <button type="button" id="toggleDetail" hidden></button>
+   <button class="round" id="armOut" aria-label="缩小模型" data-label="Zoom out of model"><svg class="ic"><use href="#minus"/></svg></button>
+   <button class="round" id="armIn" aria-label="放大模型" data-label="Zoom in on model"><svg class="ic"><use href="#plus"/></svg></button>
+   <button class="round" id="armCenter" aria-label="还原模型视角" data-label="Reset view"><svg class="ic"><use href="#locate"/></svg></button>
+  </div></div>
+ <div class="armText"><span class="overline">ROBOTICS &nbsp; / &nbsp; INTERACTIVE STUDY</span>
+ <h3>OpenArm<span>1.0</span></h3><p data-en="Two seven-axis arms. A tiny Earth between their fingertips.">七轴双臂，指尖托起一颗地球。</p>
+ <div class="armActions"><button class="lineBtn magnet" id="study"><span data-en="Joints">查看关节</span><svg class="ic"><use href="#nw"/></svg></button>
+ <button class="lineBtn magnet" id="studyGrip"><span data-en="Gripper">夹爪特写</span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" aria-hidden="true"><path d="M2 18h20M5 18v-3l6-12h2l6 12v3M10 18l1-8 1-3 1 3 1 8M9 21h6"/></svg></button></div></div>
+ <div class="armInfo"><span data-en="Model study · Drag to rotate">模型演示 · 拖动旋转</span><a href="https://github.com/enactic/openarm_description" target="_blank" rel="noreferrer">Enactic <svg class="ic"><use href="#nw"/></svg></a></div>
+ <div class="studio" hidden id="studio"><button class="close round" id="doneStudy" aria-label="关闭关节面板" data-label="Close joint controls"><svg class="ic"><use href="#close"/></svg></button><span class="overline">OPENARM 1.0</span>
+ <h3 data-en="Joint study">关节观察</h3><div id="jointButtons"></div>
+ <div class="value"><label for="jointAngle" id="jointName"></label><output id="angle" for="jointAngle"></output></div>
+ <input type="range" id="jointAngle" step="0.01"><div class="studioRow"><button id="resetPose" data-en="Reset">复位</button><button id="linkPose" aria-pressed="true" data-en="Mirror both arms">双臂联动</button></div>
+ <p class="note" data-en="A visual study of the joint ranges. No hardware is connected.">仅作关节范围示意，未连接实机。</p></div>
+ </article>
+ <div class="studies">
+  <h3 class="kicker"><svg class="ic"><use href="#star"/></svg><span data-en="Research notes">研究手记</span></h3>
+  <details class="studyNote" id="replan">
+   <summary><small>01</small><span>CEGAR-VLA</span><b data-en="After a stop, where should a new plan begin?">停下来以后，从哪里重新出发？</b><svg class="ic"><use href="#plus"/></svg></summary>
+   <div class="noteBody"><div>
+    <p data-en="An open drawer blocks a bowl on its way across the table. I want the robot to notice where the bowl stopped, start a new plan there, and remember what got in the way.">碗已经挪了一半，打开的抽屉挡住了去路。我想让机器人看清停下来的那一刻，手和碗各在哪里，从那里重新规划，记住这次遇到的障碍。</p>
+    <label for="drawerPos"><span data-en="Slide the drawer open">拉开抽屉</span><output id="drawerResult" for="drawerPos"></output></label>
+    <input id="drawerPos" type="range" min="0" max="100" value="76">
+    <small data-en="Top view · Concept sketch">俯视图 · 概念示意</small>
+   </div>
+   <svg class="diagram" viewBox="0 0 530 248" role="img" aria-label="抽屉挡住直线路径时，碗从停下的位置绕行。" data-label="When the drawer blocks the path, the bowl takes a detour from the stopping point.">
+    <defs><linearGradient id="drawerFill" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0d1929"/><stop offset="1" stop-color="#283e5b"/></linearGradient></defs>
+    <path d="M60 119H471" class="ghost"/>
+    <circle cx="60" cy="119" r="21" class="ghost"/>
+    <circle cx="471" cy="119" r="25" class="ghost"/>
+    <path d="M464 119h14M471 112v14M60 113v12M54 119h12" class="axis"/>
+    <path d="M60 119H195" class="ink"/>
+    <path id="detour" class="ink flowing"/>
+    <path d="M456 111l11 8-11 8" class="ink"/>
+    <g id="drawerShape">
+     <rect x="222" y="-200" width="103" height="200" fill="url(#drawerFill)" stroke="#86a1c7" rx="4"/>
+     <path d="M229-167V-9H318V-167M222-6H325" class="axis"/>
+     <path d="M256 1V6H291V1" class="ink"/>
+    </g>
+    <g id="bowlMark"><circle cx="0" cy="119" r="20" fill="#263e64" stroke="#e7f3ff" stroke-width="2"/><circle cx="0" cy="119" r="12" class="axis"/><circle cx="0" cy="119" r="3" fill="#fff"/></g>
+    <path id="stopMark" d="M222 101V137" stroke="#f2bf86" stroke-width="3" stroke-linecap="round"/>
+    <text x="60" y="168" text-anchor="middle" data-en="Start">起点</text><text x="471" y="168" text-anchor="middle" data-en="Goal">目标</text>
+   </svg></div>
+  </details>
+  <details class="studyNote" id="foresight">
+   <summary><small>02</small><span>Action-Grounded Foresight</span><b data-en="What might the gripper hit first?">夹爪会先碰到什么？</b><svg class="ic"><use href="#plus"/></svg></summary>
+   <div class="noteBody"><div>
+    <p data-en="The lemon is in plain sight. The rim of the bowl never moves, but a wide grasp can still hit it first. I study how a proposed action tells a robot which surfaces to pay attention to.">柠檬就在那里，碗沿也一直没动。夹爪多张开一点，先碰到的可能就是碗沿。我想让机器人根据下一步动作，提前找出沿途需要留意的表面。</p>
+    <label for="gripPos"><span data-en="Gripper opening">夹爪开度</span><output id="gripResult" for="gripPos"></output></label>
+    <input id="gripPos" type="range" min="0" max="100" value="83">
+    <small data-en="Side view · Concept sketch">侧视图 · 概念示意</small>
+   </div>
+   <svg class="diagram" viewBox="0 0 530 248" role="img" aria-label="夹爪开度会改变与碗沿的间隙。" data-label="The gripper opening changes how much space is left along the bowl rim.">
+    <defs><linearGradient id="lemonFill" x1=".25" y1="0" x2=".7" y2="1"><stop stop-color="#ffecaf"/><stop offset="1" stop-color="#bd7f3d"/></linearGradient></defs>
+    <path d="M98 200H432M265 20V218" class="ghost"/>
+    <path d="M168 103L201 185Q206 200 219 200H311Q324 200 329 185L362 103" fill="#15273f" stroke="#94aed2" stroke-width="1.8"/>
+    <path d="M175 103L207 183Q210 193 223 193H307Q320 193 323 183L355 103" class="axis"/>
+    <path d="M166 103H176M354 103H364" class="ink"/>
+    <path id="lemonShape" d="M230 169C232 163 236 167 240 158C246 146 267 144 281 152C292 158 291 166 297 166Q304 172 296 175C289 179 291 189 272 192Q244 195 237 179Q227 174 230 169Z" fill="url(#lemonFill)"/>
+    <path id="gripPath" class="ghost"/>
+    <g id="gripShape"><g transform="scale(1 1.18)">
+     <defs>
+      <linearGradient id="gripMotor"><stop stop-color="#0e2136"/><stop offset=".18" stop-color="#466186"/><stop offset=".61" stop-color="#223654"/><stop offset="1" stop-color="#0a1222"/></linearGradient>
+      <g id="gripFinger">
+       <rect x="12" y="-72" width="23" height="10" rx="2" fill="#4d6c90" stroke="#dae9ff"/>
+       <path d="M10-61H35V-56H10Z" fill="#d0e4fb" stroke="#d0e4fb" stroke-linejoin="round"/>
+       <path d="M12-56H31L8-3Q7 0 4 0H1Q0 0 0-2V-9Q12-22 12-56Z" fill="#12223c" stroke="#c4ddff" stroke-width="1.65" stroke-linejoin="round"/>
+       <path d="M15-50H24L10-21Q15-33 15-50Z" fill="#365578"/>
+       <path d="M2-9V-2" stroke="#789ec6" stroke-width="2.7"/>
+       <circle cx="19" cy="-45" r="1.6" fill="#9dbee4"/><circle cx="12" cy="-28" r="1.5" fill="#9dbee4"/>
+      </g>
+     </defs>
+     <rect x="241" y="-136" width="48" height="55" rx="6" fill="url(#gripMotor)" stroke="#c4ddff" stroke-width="1.5"/>
+     <rect x="238" y="-94" width="54" height="8" rx="2" fill="#6f88a9" stroke="#d7e7ff"/>
+     <path d="M230-83V-76H300V-83M134-81V-73H396V-81" stroke="#d5e7ff" stroke-width="3" fill="none" stroke-linejoin="round"/>
+     <rect x="139" y="-76" width="252" height="7" rx="2" fill="#243851" stroke="#96b7de"/>
+     <use id="gripJawL" href="#gripFinger"/><use id="gripJawR" href="#gripFinger"/></g>
+    </g>
+    <g id="touchMarks" fill="#ffb85a" stroke="#fff0cc"><circle r="4"/><circle r="4"/></g>
+    <text x="406" y="108" data-en="Rim">碗沿</text>
+   </svg></div>
+  </details>
+ </div>
+</section>
+<section id="haerin" aria-labelledby="haerinTitle">
+ <div class="haTop"><span class="kicker"><svg class="ic"><use href="#cat"/></svg><span data-en="Personal collection">私人收藏</span></span><span class="overline">NEWJEANS &nbsp; / &nbsp; 05.15</span></div>
+ <div class="cover" id="photoBook">
+  <figure class="plate">
+   <button class="mainPhoto photograph" id="plateButton" aria-label="放大照片" data-label="View photograph"><img id="plateImage" loading="lazy" alt="Haerin"><span id="plateNumber"></span></button>
+   <figcaption id="plateCredit"><a id="plateSource" target="_blank" rel="noreferrer"></a><a id="plateLicense" target="_blank" rel="noreferrer" hidden></a></figcaption>
+  </figure>
+  <div class="caption">
+   <div class="korean"><span lang="ko">강해린</span><b></b><svg class="ic"><use href="#cat"/></svg></div>
+   <h2 id="haerinTitle">Hae<em>rin</em></h2>
+   <p data-en="A page for Haerin, away from the lab.">实验室之外，留一页给我喜欢的 Haerin。</p>
+   <div class="selection">
+    <div id="photoChapters" role="group" aria-label="影集分辑" data-label="Album chapters"></div>
+    <div class="strip" id="strip" role="group" aria-label="照片小样" data-label="Contact sheet"></div>
+   </div>
+   <div class="pressButtons"><button class="lineBtn" id="album"><span data-en="Open album">翻开影集</span><small id="sheetCount"></small><svg class="ic"><use href="#nw"/></svg></button><button id="readMore" class="lineBtn" data-en="More editorials ↗">更多画报 ↗</button></div>
+  </div>
+ </div>
+ <div class="creditLine"><span data-en="Personal collection · Unofficial">个人收藏 · 非官方页面</span><span data-en="Select a thumbnail, then open the full image">点选小样换片 · 点大图放大</span></div>
+</section>
+<section id="about" aria-labelledby="aboutTitle">
+ <div class="kicker"><svg class="ic"><use href="#star"/></svg><span data-en="About me">关于我</span></div>
+ <div class="bio"><h2 id="aboutTitle">Hanxuan <em>Zhou</em></h2><p data-en="I study embodied AI and robot learning at East China Normal University. I like questions hidden in small movements. When a robot lifts a cup, how high should it go to clear the shelf?">我在华东师范大学研究具身智能与机器人学习。我喜欢从日常动作里找问题。比如，要让机械臂端起杯子，它得抬多高，才能刚好越过搁板的边缘？</p>
+ <div class="mail"><a href="mailto:51295902169@stu.ecnu.edu.cn">51295902169@stu.ecnu.edu.cn <svg class="ic"><use href="#nw"/></svg></a><button id="copy" aria-label="复制邮箱" data-label="Copy email"><svg class="ic"><use href="#copyIcon"/></svg></button><span id="copyStatus" role="status"></span></div></div>
+ <footer><span>© 2026 Hanxuan Zhou</span><a href="https://github.com/hanxuan0726" target="_blank" rel="noreferrer">GitHub ↗</a><button id="creditBtn" data-en="Credits">素材来源</button><a href="#home"><span data-en="Back to Earth">回到地球</span> ↑</a></footer>
+</section>
+</main>
+<dialog id="reading" class="sheet" aria-labelledby="readingTitle">
+ <div class="sheetHead"><h2 id="readingTitle" data-en="Editorials & photo posts">画报与原帖</h2><button class="round" data-close aria-label="关闭" data-label="Close"><svg class="ic"><use href="#close"/></svg></button></div>
+ <div class="readingList">
+  <a href="https://www.wkorea.com/2024/02/23/%EC%97%B4%EC%9D%BC%EA%B3%B1-%EC%82%B4-%EA%B0%95%ED%95%B4%EB%A6%B0%EA%B3%BC-%EB%89%B4%EC%A7%84%EC%8A%A4-%ED%95%B4%EB%A6%B0%EC%9D%98-%EA%B0%99%EA%B3%A0%EB%8F%84-%EB%8B%A4%EB%A5%B8-%EC%96%BC%EA%B5%B4/" rel="noreferrer" target="_blank"><small>01</small><span>Vol. 3<b>W Korea</b></span>↗</a>
+<a href="https://www.wkorea.com/2024/02/15/vol-3-%EC%9A%B0%EB%A8%BC-%EC%BB%A4%EB%B2%84%EC%9D%98-%EC%A3%BC%EC%9D%B8%EA%B3%B5-%EB%89%B4%EC%A7%84%EC%8A%A4-%ED%95%B4%EB%A6%B0/" rel="noreferrer" target="_blank"><small>02</small><span>Newcoming<b>W Korea</b></span>↗</a>
+<a href="https://weverse.io/newjeansofficial/media/4-236645726" rel="noreferrer" target="_blank"><small>03</small><span>NewJeans Day<b>Weverse</b></span>↗</a>
+<a href="https://www.newjeans.jp/profile/HAERIN" rel="noreferrer" target="_blank"><small>04</small><span>Artist Profile<b>NewJeans Japan</b></span>↗</a>
+<a href="https://www.newjeans.jp/news/rrardy" rel="noreferrer" target="_blank"><small>05</small><span>ELLE Japon · 2025.02<b>NewJeans Japan</b></span>↗</a>
+<a href="https://www.marieclairekorea.com/beauty/2026/08/dior-with-haerin/" rel="noreferrer" target="_blank"><small>06</small><span>2026.09<b>Marie Claire Korea</b></span>↗</a>
+<a href="https://www.vogue.co.kr/2024/04/17/%ED%81%B4%EB%9E%98%EC%8B%9D%EC%9D%98-%EB%B0%98%EC%A0%84-%EB%94%94%EC%98%AC-%EC%87%BC%EC%97%90-%EC%B0%B8%EC%84%9D%ED%95%9C-%ED%95%B4%EB%A6%B0/" rel="noreferrer" target="_blank"><small>07</small><span>Dior · New York 2024<b>Vogue Korea</b></span>↗</a>
+<a href="https://www.newjeans.jp/news/tdqjki" rel="noreferrer" target="_blank"><small>08</small><span>ELLE Japon · 2024.02<b>NewJeans Japan</b></span>↗</a>
+<a href="https://weverse.io/newjeansofficial/media/3-163676498" rel="noreferrer" target="_blank"><small>09</small><span>Happy Haerin Day · I<b>Weverse</b></span>↗</a>
+<a href="https://weverse.io/newjeansofficial/media/4-163683225" rel="noreferrer" target="_blank"><small>10</small><span>Happy Haerin Day · II<b>Weverse</b></span>↗</a>
+ </div>
+</dialog>
+
+<dialog id="viewer" aria-label="Haerin 影集" data-label="Haerin album"><div class="viewerTop"><span class="overline">HAERIN &nbsp;/&nbsp; <span id="photoNumber" aria-live="polite"></span><span id="viewerChapter"></span></span><button class="round" data-close aria-label="关闭" data-label="Close"><svg class="ic"><use href="#close"/></svg></button></div><img id="fullPhoto" alt="Haerin">
+ <div class="viewerBottom"><button id="prior" class="round" aria-label="上一张" data-label="Previous"><svg class="ic back"><use href="#arrow"/></svg></button>
+ <div><span id="photoTitle"></span><div id="imageCredits"><a target="_blank" rel="noreferrer" id="photoSource"></a><a target="_blank" rel="noreferrer" id="photoLicense" hidden></a></div></div>
+ <button id="following" class="round" aria-label="下一张" data-label="Next"><svg class="ic"><use href="#arrow"/></svg></button></div></dialog>
+<dialog id="editor" class="sheet" aria-labelledby="editTitle">
+ <div class="sheetHead"><h2 id="editTitle" data-en="My places">我的足迹</h2><button data-close class="round" aria-label="关闭" data-label="Close"><svg class="ic"><use href="#close"/></svg></button></div>
+ <div class="editContent"><p class="note" data-en="Changes stay in this browser. Export places.js to keep a copy for your site.">改动只保存在当前浏览器。导出 places.js 可用于更新站点。</p>
+ <label for="find" data-en="Find a city">搜索城市</label><input id="find" type="search" autocomplete="off" placeholder="杭州 / Hangzhou"><div id="matches"></div>
+ <details id="custom"><summary data-en="Add by coordinates">按坐标添加地点</summary>
+ <form id="addPlace"><input id="placeName" required maxlength="30" placeholder="地点 / Place" aria-label="地点 / Place"><input type="number" id="lat" min="-90" max="90" step="any" required placeholder="纬度 / Lat" aria-label="纬度 / Lat"><input type="number" id="lon" min="-180" max="180" step="any" required placeholder="经度 / Lon" aria-label="经度 / Lon"><button type="submit" data-en="Add">添加</button></form></details>
+ <div id="editStatus" aria-live="polite"></div>
+ <div id="manage"></div></div>
+ <div class="sheetBottom"><button id="undo" data-en="Undo" disabled>撤销</button><button id="export" class="solid" data-en="Export places.js">导出 places.js</button></div>
+</dialog>
+<dialog id="credits" class="sheet" aria-labelledby="creditTitle"><div class="sheetHead"><h2 id="creditTitle" data-en="Credits">素材来源</h2><button class="round" data-close aria-label="关闭" data-label="Close"><svg class="ic"><use href="#close"/></svg></button></div><div class="sources">
+ <h3 data-en="Earth & locations">地球与地点</h3>
+ <p><a href="https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/">NASA Earth Observatory · Black Marble 2016</a><br><a href="https://www.solarsystemscope.com/textures/">Solar System Scope</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a><br><a href="https://datav.aliyun.com/portal/school/atlas/area_selector">DataV</a> / <a href="https://developers.google.com/public-data/docs/canonical/countries_csv">Google Public Data</a> / <a href="https://www.geonames.org/">GeoNames · CC BY 4.0</a></p>
+ <h3>OpenArm 1.0</h3><p><a href="https://github.com/enactic/openarm_description">Enactic, Inc. · OpenArm Description</a> / Apache 2.0<br><a href="https://github.com/enactic/openarm_description/tree/1717c4fa8948cb8156fb1eea48307f5634a269e2/assets/end_effector/parallel_link" data-en="Parallel gripper · 0–88 mm">平行夹爪 · 0–88 mm</a><br><a href="https://threejs.org/">Three.js</a> / MIT</p>
+ <h3>Haerin</h3><p id="haerinNotice" data-en="Personal fan collection. Select an image for its source and credits. Rights belong to the respective creators.">个人收藏。点选照片可查看来源与署名，权利归相关权利人。</p>
+ <div id="photoColophon"></div>
+ <h3 data-en="Typeface">字体</h3><p>Newsreader / Production Type · SIL OFL 1.1</p></div></dialog>
+<div class="cursor" id="cursor" aria-hidden="true"><svg><use href="#star"/></svg></div>
+</body></html>
